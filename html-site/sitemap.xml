@@ -774,4 +774,22 @@
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
+<url>
+<loc>https://animare.vet/tr/blog/kedi-kopek-ic-parazit/</loc>
+<xhtml:link rel="alternate" hreflang="tr" href="https://animare.vet/tr/blog/kedi-kopek-ic-parazit/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://animare.vet/en/blog/internal-parasites-cats-dogs/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://animare.vet/tr/blog/kedi-kopek-ic-parazit/" />
+<lastmod>2026-12-10</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://animare.vet/en/blog/internal-parasites-cats-dogs/</loc>
+<xhtml:link rel="alternate" hreflang="tr" href="https://animare.vet/tr/blog/kedi-kopek-ic-parazit/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://animare.vet/en/blog/internal-parasites-cats-dogs/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://animare.vet/tr/blog/kedi-kopek-ic-parazit/" />
+<lastmod>2026-12-10</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
 </urlset>
