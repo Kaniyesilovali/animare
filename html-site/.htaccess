@@ -19,3 +19,6 @@ RedirectMatch 301 ^/tr/services/(.+)$       /tr/hizmetler/$1
 # Eski kök dizindeki görsel yolları → /images/
 RedirectMatch 301 ^/AniMare\.png$                 /images/AniMare.png
 RedirectMatch 301 ^/animare_veteriner_logo\.png$  /images/animare_veteriner_logo.png
+
+# Kök index.html doğrudan erişim → TR ana sayfa
+RedirectMatch 301 ^/index\.html$ /tr/
