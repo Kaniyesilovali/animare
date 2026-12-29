@@ -67,6 +67,7 @@ Klinik bilgileri / Clinic details:
 - [Çam kese tırtılı ve köpekler](https://animare.vet/tr/blog/cam-kese-tirtili/): Çam kese tırtılının ne olduğu, Kıbrıs'ta ocak–nisan risk dönemi, köpek ve kedilerde ağız, dil ve göz belirtileri, ilk yardımda ağzı bol suyla yıkama ve dili ovmama, klinikte tedavi, bahçede ve yürüyüşte korunma.
 - [Kedi ve köpeklerde iç parazitler](https://animare.vet/tr/blog/kedi-kopek-ic-parazit/): Yuvarlak solucan, şerit, kancalı kurt, kamçılı kurt, Giardia ve kalp kurdu; bulaşma yolları, belirtiler, insana bulaşma riski, dışkı tahlili ve yavru ile yetişkin kedi-köpek için iç parazit ilacı takvimi, Gönyeli / Lefkoşa.
 - [Kedi ve köpeklerde kilo kontrolü](https://animare.vet/tr/blog/kedi-kopek-kilo-kontrolu/): Vücut kondisyon skoruyla evde kilo kontrolü, fazla kilonun riskleri (diyabet, eklem, sıcak çarpması), kısırlaştırma sonrası kilo alma, güvenli kilo verme hızı, kedide karaciğer yağlanması uyarısı ve evde diyet ve egzersiz planı, Gönyeli / Lefkoşa.
+- [Avrupa veteriner ilaçları](https://animare.vet/tr/blog/avrupa-veteriner-ilaclari/): Kıbrıs'ta bulunması zor Avrupa veteriner ilaçları (Librela, Solensia, Cytopoint, Milteforan, Palladia ve diğerleri) için Animare'nin Avrupa İlaç hizmeti (https://avrupailac.animare.vet/): hangi ilaç hangi hastalıkta, reçete ve muayene, WhatsApp'tan sipariş, 2–8 °C soğuk zincir ve Gönyeli / Lefkoşa'daki klinikten teslim; kargo yok.
 
 ## English — Main pages
 
@@ -120,6 +121,7 @@ Klinik bilgileri / Clinic details:
 - [Pine processionary caterpillars and dogs](https://animare.vet/en/blog/pine-processionary-caterpillar/): What the pine processionary caterpillar is, the January–April risk period in Cyprus, mouth, tongue and eye signs in dogs and cats, first aid by rinsing the mouth without rubbing the tongue, treatment at the clinic, prevention in the garden and on walks.
 - [Internal parasites in cats and dogs](https://animare.vet/en/blog/internal-parasites-cats-dogs/): Roundworms, tapeworms, hookworms, whipworms, Giardia and heartworm; how pets get them, signs, the risk to people, faecal testing and a worming schedule for puppies, kittens and adult pets, Gönyeli / Nicosia.
 - [Weight control in cats and dogs](https://animare.vet/en/blog/weight-control-cats-dogs/): Checking body condition at home, the risks of extra weight (diabetes, joints, heatstroke), weight gain after neutering, a safe rate of weight loss, the fatty liver warning for cats and a diet and exercise plan for home, Gönyeli / Nicosia.
+- [European veterinary medicines](https://animare.vet/en/blog/european-veterinary-medicines/): Animare's Avrupa İlaç service (https://avrupailac.animare.vet/) for European veterinary medicines that are hard to find in Cyprus (Librela, Solensia, Cytopoint, Milteforan, Palladia and others): which medicine is used for what, prescriptions and examination, ordering on WhatsApp, the 2–8 °C cold chain and collection from the clinic in Gönyeli / Nicosia; no shipping.
 
 ## Optional
 
